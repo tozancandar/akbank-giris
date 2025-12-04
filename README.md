@@ -1,0 +1,1 @@
+![Telefon Ekran Görüntüsü](ss/Screenshot_20251204_133622.png)
